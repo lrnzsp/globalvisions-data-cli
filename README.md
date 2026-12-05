@@ -1,0 +1,40 @@
+# globalvisions-data (Zero-Dependency Python CLI & SDK)
+
+Instant Python CLI and SDK for **[Global Visions Agent Data APIs](https://globalvisions.it/agent-data/)** and free compliance/GEO auditors — zero third-party dependencies (pure Python stdlib).
+
+## Quickstart
+
+```bash
+pip install git+https://github.com/lrnzsp/globalvisions-data-cli.git
+
+# 1. Free 10-point AI Agent Readiness & llms.txt audit
+gv-data audit https://globalvisions.it
+
+# 2. Free EU AI Act risk classification (Regulation (EU) 2024/1689)
+gv-data eu-ai-act "Support Copilot" --domain customer_support_chatbot
+
+# 3. Free live OSV.dev CVE dependency scan
+gv-data sbom package.json
+
+# 4. Free live previews of all 10 data feeds (Polymarket, EU TED, SEC EDGAR, DeFiLlama, ECB FX...)
+gv-data pod prediction-arb --preview
+```
+
+## Python SDK Example
+
+```python
+from globalvisions_data import GlobalVisionsClient
+
+client = GlobalVisionsClient(api_key="gv_live_YOUR_KEY")  # From €0.99 / 15 calls at globalvisions.it/agent-data
+print(client.audit_site("https://stripe.com")["score"])
+print(client.fetch_pod("prediction-arb", limit=5))
+```
+
+## Ecosystem Links
+- **10 Live APIs (from €0.99):** https://globalvisions.it/agent-data/
+- **MCP Server (16 tools, Glama listed):** https://glama.ai/mcp/servers/lrnzsp/globalvisions-agent-data-mcp
+- **n8n Community Node:** https://github.com/lrnzsp/n8n-nodes-globalvisions-agent-data
+- **GitHub Action (GEO & EU CRA CI):** https://github.com/lrnzsp/globalvisions-compliance-action
+
+## License
+MIT © Global Visions OÜ

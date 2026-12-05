@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "globalvisions-data"
+version = "1.0.0"
+description = "Zero-dependency Python CLI & SDK for Global Visions Agent Data APIs (Polymarket spreads, EU TED tenders, SEC EDGAR, DeFiLlama, CVE/OSV) + free AI Agent Readiness (llms.txt) & EU CRA SBOM audits."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Global Visions OÜ", email = "hello@globalvisions.it" }]
+keywords = ["llms-txt", "geo", "eu-ai-act", "eu-cra", "sbom", "polymarket", "sec-edgar", "eu-ted", "defillama", "mcp", "ai-agents"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://globalvisions.it/agent-data/"
+Documentation = "https://globalvisions.it/guides/"
+Repository = "https://github.com/lrnzsp/globalvisions-data-cli"
+
+[project.scripts]
+gv-data = "globalvisions_data.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
