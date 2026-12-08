@@ -30,6 +30,15 @@ print(client.audit_site("https://stripe.com")["score"])
 print(client.fetch_pod("prediction-arb", limit=5))
 ```
 
+## Run Hosted on Apify Store (Pay-Per-Event)
+
+Run these tools serverless on Apify with zero API key setup (**[apify.com/lrnz](https://apify.com/lrnz)**):
+- **EU TED Tenders Intelligence (`$0.01/event`):** https://apify.com/lrnz/aoe-eu-ted-tenders-intelligence
+- **Polymarket Mispricing Scanner (`$0.01/event`):** https://apify.com/lrnz/globalvisions-polymarket-mispricing-scanner
+- **AI Agent Readiness & GEO Auditor (`$0.05/event`):** https://apify.com/lrnz/ai-agent-readiness-geo-auditor
+- **EU AI Act Article 50 Classifier (`$0.05/event`):** https://apify.com/lrnz/eu-ai-act-article-50-classifier
+- **EU CRA SBOM & CVE Auditor (`$0.05/event`):** https://apify.com/lrnz/eu-cra-sbom-cve-auditor
+
 ## Ecosystem Links
 - **10 Live APIs (from €0.99):** https://globalvisions.it/agent-data/
 - **MCP Server (16 tools, Glama listed):** https://glama.ai/mcp/servers/lrnzsp/globalvisions-agent-data-mcp
